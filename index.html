@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vishal Yadav - Biodata</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      max-width: 800px;
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+      padding: 28px 28px 32px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .header {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 22px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 18px;
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #e5e7eb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 32px;
+      font-weight: 700;
+      color: #4b5563;
+    }
+
+    .title-block h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 4px;
+    }
+
+    .title-block p {
+      font-size: 14px;
+      color: #6b7280;
+      line-height: 1.4;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      background: #eef2ff;
+      color: #4338ca;
+      padding: 4px 9px;
+      border-radius: 999px;
+      margin-top: 6px;
+    }
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #4f46e5;
+    }
+
+    .section {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 3px;
+      height: 14px;
+      border-radius: 999px;
+      background: #4f46e5;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 24px;
+      font-size: 14px;
+      color: #374151;
+    }
+
+    .field-label {
+      font-weight: 500;
+      color: #6b7280;
+    }
+
+    .field-value {
+      font-weight: 500;
+      color: #111827;
+    }
+
+    .list {
+      font-size: 14px;
+      color: #374151;
+      margin-left: 16px;
+      margin-top: 4px;
+    }
+
+    .list li {
+      margin-bottom: 3px;
+    }
+
+    .footer {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed #e5e7eb;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    .contact-link {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 7px 14px;
+      font-size: 13px;
+      border-radius: 999px;
+      border: 1px solid #4f46e5;
+      background: #4f46e5;
+      color: #ffffff;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .download-btn:hover {
+      background: #4338ca;
+      border-color: #4338ca;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px 18px 22px;
+      }
+
+      .header {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .avatar {
+        width: 70px;
+        height: 70px;
+        font-size: 26px;
+      }
+
+      .title-block h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <!-- Header -->
+    <header class="header">
+      <div class="avatar">VY</div>
+      <div class="title-block">
+        <h1>Vishal Yadav</h1>
+        <p>Software Engineer &mdash; PSAG Technologies</p>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>4+ years experience</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Personal Details -->
+    <section class="section">
+      <h2 class="section-title">Personal Details</h2>
+      <div class="grid-2">
+        <div>
+          <span class="field-label">Date of Birth: </span>
+          <span class="field-value">01/01/1998</span>
+        </div>
+        <div>
+          <span class="field-label">Place of Birth: </span>
+          <span class="field-value">Sultanpur</span>
+        </div>
+        <div>
+          <span class="field-label">Height: </span>
+          <span class="field-value">5.10 Feet</span>
+        </div>
+        <div>
+          <span class="field-label">Colour: </span>
+          <span class="field-value">Fair</span>
+        </div>
+        <div>
+          <span class="field-label">Blood Group: </span>
+          <span class="field-value">AB+</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <ul class="list">
+        <li>
+          <strong>Highschool:</strong>
+          Gyan Deep Public School Shikohabad (CBSE)
+        </li>
+        <li>
+          <strong>Intermediate:</strong>
+          Gyan Deep Sr. Sec. Public School Shikohabad (CBSE)
+        </li>
+        <li>
+          <strong>Graduation (B.Tech):</strong>
+          IMS Engineering College, Ghaziabad
+        </li>
+        <li>
+          <strong>PG Diploma:</strong>
+          CDAC (Centre for Development of Advanced Computing), Bangalore
+        </li>
+      </ul>
+    </section>
+
+    <!-- Occupation -->
+    <section class="section">
+      <h2 class="section-title">Occupation</h2>
+      <div class="grid-2">
+        <div>
+          <span class="field-label">Current Organization: </span>
+          <span class="field-value">PSAG Technologies</span>
+        </div>
+        <div>
+          <span class="field-label">Job Profile: </span>
+          <span class="field-value">Software Engineer</span>
+        </div>
+        <div>
+          <span class="field-label">Work Experience: </span>
+          <span class="field-value">4+ years</span>
+        </div>
+        <div>
+          <span class="field-label">Salary (Yearly): </span>
+          <span class="field-value">16 LPA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section class="section">
+      <h2 class="section-title">Hobbies</h2>
+      <ul class="list">
+        <li>Playing Cricket</li>
+        <li>Watching Movies</li>
+        <li>Travelling</li>
+        <li>Reading</li>
+      </ul>
+    </section>
+
+    <!-- Family -->
+    <section class="section">
+      <h2 class="section-title">Family Details</h2>
+      <div class="grid-2">
+        <div>
+          <span class="field-label">Father’s Name: </span>
+          <span class="field-value">Shri Gopi Chand Yadav</span>
+        </div>
+        <div>
+          <span class="field-label">Father’s Occupation: </span>
+          <span class="field-value">Retired from UP Police (Inspector)</span>
+        </div>
+        <div>
+          <span class="field-label">Mother’s Name: </span>
+          <span class="field-value">SMT. Guddi Devi</span>
+        </div>
+        <div>
+          <span class="field-label">Mother’s Occupation: </span>
+          <span class="field-value">Housewife</span>
+        </div>
+      </div>
+      <div style="margin-top:8px;">
+        <span class="field-label">Brothers:</span>
+        <ul class="list">
+          <li>Desh Deepak Yadav (Gram Pradhan)</li>
+          <li>Narendra Yadav (UP Police)</li>
+          <li>Deepak Yadav (Businessman)</li>
+        </ul>
+      </div>
+      <div style="margin-top:4px;">
+        <span class="field-label">Sisters:</span>
+        <span class="field-value">Navneet Yadav, Mamta Yadav (Govt Teacher)</span>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section">
+      <h2 class="section-title">Contact</h2>
+      <div class="grid-2">
+        <div>
+          <span class="field-label">Phone: </span>
+          <a class="contact-link" href="tel:+91875065400">+91 87506 5400</a>
+        </div>
+        <div>
+          <span class="field-label">Email: </span>
+          <a class="contact-link" href="mailto:vishhal199652@gmail.com">
+            vishhal199652@gmail.com
+          </a>
+        </div>
+      </div>
+      <div style="margin-top:6px;">
+        <span class="field-label">Address: </span>
+        <span class="field-value">
+          Vill- Sultanpur, Post- Sahpau, District- Hathras (281307)
+        </span>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>Biodata of Vishal Yadav</span>
+      <span>Designed for web view</span>
+    </footer>
+  </main>
+</body>
+</html>
